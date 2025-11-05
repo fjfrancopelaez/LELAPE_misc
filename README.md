@@ -1,4 +1,4 @@
-# Miscelaneous
+# LELAPE_Misc
 In this folder you will find some useful scripts and other software. This is not a part of LELAPE itself but it can help you to make its use easier. Every tool is inside a folder.
 
 This is a list of the available tools:
